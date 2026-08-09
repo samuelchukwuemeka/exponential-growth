@@ -2,10 +2,7 @@
     Copyright 2018 - Samuel Dominic Chukwuemeka (Samdom For Peace)
     www.samuelchukwuemeka.com
     www.chukwuemekasamuel.com
-    www.chukwuemeka-samuel.appspot.com
-    www.exponential-growth.appspot.com
-    www.exponential-decay.appspot.com
-    www.exponents-logarithms.appspot.com
+    https://samuelchukwuemeka.github.io/exponential-growth/
 */
 
 "use strict";
